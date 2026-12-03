@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/logistics-programming/>
+
 # Logistics Programming
 
 The **Logistics Processor** adds rule-based supply policies — *if stock is below/above X, then act* —

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/conduits/>
+
 # Conduits
 
 > **Redesign note:** the **[Universal Duct](Universal-Duct-and-Storage.md)** is now the default conduit —

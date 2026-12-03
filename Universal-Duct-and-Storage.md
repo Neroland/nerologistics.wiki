@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/universal-duct-and-storage/>
+
 # Universal Duct & Native Storage
 
 Stage 8 introduces the **Universal Duct** — one duct that carries **items and fluids** on a single

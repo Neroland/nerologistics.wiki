@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/auto-crafting/>
+
 # Auto-Crafting
 
 The **Auto-Crafter** crafts items on its own by pulling ingredients from the network it is attached to.

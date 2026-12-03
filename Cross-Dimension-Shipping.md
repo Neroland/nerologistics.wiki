@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/cross-dimension-shipping/>
+
 # Cross-Dimension Shipping
 
 The **Rocket Cargo Port** ships cargo between dimensions. How a shipment travels depends on whether

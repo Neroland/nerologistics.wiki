@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/storage-network/>
+
 # Storage Network
 
 The **storage network** turns a conduit network into digital bulk storage: portable **storage

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/buffers/>
+
 # Buffers
 
 A **Buffer** holds a set amount of items on the network. Each buffer runs in one of two modes, toggled

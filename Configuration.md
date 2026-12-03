@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/configuration/>
+
 # Configuration
 
 NeroLogistics config is managed by Neroland Core's config manager (schema id `nerologistics`). Every

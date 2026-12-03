@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/controller/>
+
 # Network Controller
 
 The **Network Controller** is the single brain of a NeroLogistics network. It is **optional** —

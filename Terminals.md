@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/terminals/>
+
 # Terminals
 
 > **Redesign note:** the Storage Request Terminal now also recognises the

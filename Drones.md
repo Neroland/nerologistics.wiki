@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerologistics/drones/>
+
 # Drones
 
 > **Redesign note:** the **[Drone Port](Drone-Ports.md)** is the current drone block — standalone,
