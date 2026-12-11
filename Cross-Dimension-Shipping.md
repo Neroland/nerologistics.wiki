@@ -103,7 +103,7 @@ What changes compared to standalone:
 
 ## Shipping classes (QoS lanes)
 
-Each port has a **shipping class**, cycled with the Configurator.
+Each port has a **shipping class**, cycled with the Configurator (Neroland Core's shared wrench).
 
 **Standalone**, the class trades transit time against fuel items:
 
